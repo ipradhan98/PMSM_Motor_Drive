@@ -1,0 +1,11 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "2026-05-22_09-04-27") (type "KiCad") (uri "C:/Master_Project/PMSM motor Drive/KiCADv6/2026-05-22_09-04-27.kicad_sym") (options "") (descr ""))
+	(lib (name "2026-05-22_11-55-51") (type "KiCad") (uri "C:/Master_Project/PMSM motor Drive/KiCADv6/2026-05-22_11-55-51.kicad_sym") (options "") (descr ""))
+	(lib (name "2026-05-22_15-19-33") (type "KiCad") (uri "C:/Master_Project/PMSM motor Drive/KiCADv6/2026-05-22_15-19-33.kicad_sym") (options "") (descr ""))
+	(lib (name "2026-05-22_16-11-27") (type "KiCad") (uri "C:/Master_Project/PMSM motor Drive/KiCADv6/2026-05-22_16-11-27.kicad_sym") (options "") (descr ""))
+	(lib (name "2026-05-22_16-30-55") (type "KiCad") (uri "C:/Master_Project/PMSM motor Drive/KiCADv6/2026-05-22_16-30-55.kicad_sym") (options "") (descr ""))
+	(lib (name "2026-05-22_20-21-22") (type "KiCad") (uri "C:/Master_Project/PMSM motor Drive/KiCADv6/2026-05-22_20-21-22.kicad_sym") (options "") (descr ""))
+	(lib (name "2026-05-23_20-31-08") (type "KiCad") (uri "C:/Master_Project/PMSM motor Drive/KiCADv6/2026-05-23_20-31-08.kicad_sym") (options "") (descr ""))
+	(lib (name "TCAN3414DDFR") (type "KiCad") (uri "C:/Master_Project/PMSM motor Drive/KiCADv6/TCAN3414DDFR.kicad_sym") (options "") (descr ""))
+)
